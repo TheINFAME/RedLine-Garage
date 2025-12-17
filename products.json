@@ -1,0 +1,6 @@
+[
+  {"id":"p1","name":"Kit Tagliando Completo","desc":"Filtro olio + aria + olio 5W-40 (1L)","price":4999,"image":"assets/kit-tagliando.jpg"},
+  {"id":"p2","name":"Lampada LED H4","desc":"Luce bianca 6000K alta luminosità","price":3499,"image":"assets/led-h4.jpg"},
+  {"id":"p3","name":"Set Pastiglie Freno","desc":"Anteriore, compatibile varie marche","price":3999,"image":"assets/pastiglie.jpg"},
+  {"id":"p4","name":"Portachiavi RedLine","desc":"Accessorio ufficiale officina","price":1299,"image":"assets/portachiavi.jpg"}
+]

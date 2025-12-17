@@ -1,0 +1,39 @@
+:root{
+  --accent:#d21f2d;
+  --dark:#1b1b1b;
+  --muted:#666;
+  --bg:#f7f7f8;
+  --card:#ffffff;
+}
+*{box-sizing:border-box}
+body{font-family:Inter,system-ui,Segoe UI,Arial,sans-serif;margin:0;background:var(--bg);color:var(--dark);-webkit-font-smoothing:antialiased}
+.container{max-width:1100px;margin:0 auto;padding:20px}
+.site-header{background:#fff;border-bottom:1px solid #eee}
+.header-inner{display:flex;align-items:center;gap:16px}
+.logo{height:64px;width:auto}
+.site-header h1{font-size:20px;margin:0}
+.cart-btn{margin-left:auto;background:transparent;border:1px solid var(--accent);color:var(--accent);padding:8px 12px;border-radius:6px;cursor:pointer}
+.products-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:18px;padding:24px 0}
+.product{background:var(--card);padding:14px;border-radius:10px;box-shadow:0 6px 14px rgba(0,0,0,0.04);display:flex;flex-direction:column}
+.product img{height:140px;width:100%;object-fit:contain;background:#fafafa;border-radius:6px}
+.product h3{font-size:16px;margin:10px 0 6px}
+.product .desc{font-size:13px;color:var(--muted);flex:1}
+.product .price{font-weight:700;margin:10px 0}
+.product .actions{display:flex;gap:8px}
+.btn{background:var(--accent);color:#fff;border:none;padding:8px 10px;border-radius:6px;cursor:pointer}
+.btn.secondary{background:#eee;color:var(--dark)}
+.cart-pane{position:fixed;right:16px;top:90px;width:320px;background:var(--card);padding:16px;border-radius:10px;box-shadow:0 8px 24px rgba(0,0,0,0.08)}
+.cart-pane.hidden{display:none}
+.cart-summary{margin-top:12px;display:flex;gap:8px;flex-direction:column}
+.primary{background:var(--accent);color:#fff;border:none;padding:10px;border-radius:8px}
+.muted{background:#f0f0f0;border:none;padding:10px;border-radius:8px}
+.cart-item{display:flex;gap:10px;align-items:center;padding:8px 0;border-bottom:1px solid #f0f0f0}
+.cart-item img{width:44px;height:44px;object-fit:contain}
+.qty{display:flex;align-items:center;gap:6px}
+.modal{position:fixed;left:0;top:0;right:0;bottom:0;background:rgba(0,0,0,0.45);display:flex;align-items:center;justify-content:center}
+.modal.hidden{display:none}
+.modal-content{background:#fff;padding:20px;border-radius:10px;max-width:480px;width:100%}
+.modal-content form{display:grid;gap:8px}
+.modal-content label{display:flex;flex-direction:column;font-size:14px}
+.close{position:absolute;right:18px;top:18px;background:transparent;border:0;font-size:22px;cursor:pointer}
+@media(max-width:700px){.container{padding:12px}.cart-pane{position:static;width:100%;margin-top:12px}.header-inner{flex-wrap:wrap}.logo{height:48px}}
